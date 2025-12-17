@@ -2,6 +2,9 @@
 # Tic Tac Toe React App
 
 This is a simple Tic Tac Toe game built with React. The game allows two players to play against each other, and it includes a feature that displays falling emojis when a player wins.
+## Live Demo
+
+Check out the live game here: [Play Tic-Tac-Toe](https://tic-tac-toe-6nr9.onrender.com)
 
 ## Features
 
