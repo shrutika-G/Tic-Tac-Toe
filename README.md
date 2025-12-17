@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Tic Tac Toe React App
 
 This is a simple Tic Tac Toe game built with React. The game allows two players to play against each other, and it includes a feature that displays falling emojis when a player wins.
@@ -71,3 +72,7 @@ This project is licensed under the MIT License. See the LICENSE file for more in
 
 
 
+=======
+# Tic-Tac-Toe
+A simple Tic Tac Toe game built using React.js
+>>>>>>> 6e7a0f356dd6cebd93759ea6769f7d1baf95f257
